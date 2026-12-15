@@ -22,9 +22,9 @@ I enjoy building things, exploring new technologies, and turning ideas into prac
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=islammashrikmaker&showicons=true&theme=transparent&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=islammashrik-maker&showicons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=islammashrikmaker&layout=compact&theme=transparent&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=islammashri-kmaker&layout=compact&theme=transparent&hide_border=true)
 
 ### ⚡ My Philosophy
 
